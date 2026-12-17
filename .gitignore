@@ -11,8 +11,12 @@ out/
 # Packaging / submission archives
 *.zip
 
-# Course assignment PDF (contains personal watermark)
+# Course assignment PDF & local recording notes
 Smart Home Automation in C++.pdf
+VIDEO_SCRIPT.md
+*.mp4
+*.mkv
+*.mov
 
 # IDE / Editor folders
 .vscode/
