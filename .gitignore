@@ -1,25 +1,10 @@
-# Build artifacts
+# Local-only files (script, recordings, pdf, submission zip, etc.)
+local/
+
+# Build directory
 build/
-out/
-*.exe
-*.obj
-*.o
-*.a
-*.lib
-*.pdb
-
-# Packaging / submission archives
-*.zip
-
-# Course assignment PDF & local recording notes
-Smart Home Automation in C++.pdf
-VIDEO_SCRIPT.md
-*.mp4
-*.mkv
-*.mov
 
 # IDE / Editor folders
 .vscode/
 .vs/
 .idea/
-CMakeUserPresets.json
