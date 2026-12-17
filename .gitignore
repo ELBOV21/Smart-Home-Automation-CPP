@@ -1,0 +1,21 @@
+# Build artifacts
+build/
+out/
+*.exe
+*.obj
+*.o
+*.a
+*.lib
+*.pdb
+
+# Packaging / submission archives
+*.zip
+
+# Course assignment PDF (contains personal watermark)
+Smart Home Automation in C++.pdf
+
+# IDE / Editor folders
+.vscode/
+.vs/
+.idea/
+CMakeUserPresets.json
